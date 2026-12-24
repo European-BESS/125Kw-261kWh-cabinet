@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.lt = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Skysčiu aušinama komercinė ir pramoninė energijos kaupimo sistema (BESS)",
-    description: "125 kW / 261 kWh skysčiu aušinama „viskas viename“ komercinė ir pramoninė baterijų energijos kaupimo spinta Europos EPC rangovams, saulės jėgainių montuotojams ir C&I savininkams."
+    title: "KONJA POWER | 125kW/261kWh Pramoninė Energijos Kaupimo Sistema (Skysčio Aušinimas)",
+    description: "Viskas viename 125kW / 261kWh skysčiu aušinama pramoninė baterijų spinta verslui, EPC ir saulės elektrinių montuotojams Europoje.",
+    keywords: "energijos kaupimas 125kW 261kWh, pramoninis BESS, skysčio aušinimas, KONJA POWER"
   },
   nav: {
     overview: "Pritaikymas",

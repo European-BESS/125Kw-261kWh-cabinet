@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.da = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Væskekølet C&I BESS-skab",
-    description: "125kW / 261kWh væskekølet alt-i-en kommercielt og industrielt batterienergilagringsskab til europæiske EPC'er, solcelleinstallatører og C&I-ejere."
+    title: "KONJA POWER | 125kW/261kWh Væskekølet Erhvervs Batterilager (BESS)",
+    description: "Alt-i-én 125kW / 261kWh væskekølet kommerciel og industriel energilagring til solcelleinstallatører, EPC og virksomheder i Europa.",
+    keywords: "batterilager 125kW 261kWh, erhverv energilagring, væskekølet BESS, peak shaving, KONJA POWER"
   },
   nav: {
     overview: "Anvendelser",

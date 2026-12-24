@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.pl = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Chłodzony Cieczą Magazyn Energii C&I",
-    description: "System magazynowania energii o mocy 125kW / 261kWh, chłodzony cieczą, w obudowie typu all-in-one dla komercyjnych i przemysłowych (C&I) zastosowań, przeznaczony dla europejskich wykonawców EPC, instalatorów fotowoltaiki oraz właścicieli obiektów C&I."
+    title: "KONJA POWER | Przemysłowy Magazyn Energii 125kW/261kWh Chłodzony Cieczą",
+    description: "Kompleksowy magazyn energii BESS 125kW / 261kWh chłodzony cieczą dla firm, EPC i instalatorów PV w Europie. IP55, ochrona przeciwpożarowa aerozolowa, AI EMS.",
+    keywords: "magazyn energii 125kW 261kWh, przemysłowy BESS, chłodzenie cieczą, peak shaving, fotowoltaika dla firm, KONJA POWER"
   },
   nav: {
     overview: "Zastosowania",

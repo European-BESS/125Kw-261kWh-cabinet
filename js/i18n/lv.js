@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.lv = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Šķidrumdzesēts K&R BESS Skapis",
-    description: "125 kW / 261 kWh šķidrumdzesēts "all-in-one" komerciālais un rūpnieciskais akumulatoru enerģijas uzkrāšanas skapis Eiropas EPC uzņēmumiem, saules enerģijas uzstādītājiem un K&R īpašniekiem."
+    title: "KONJA POWER | 125kW/261kWh Rūpnieciskā Enerģijas Uzkrāšanas Sistēma (Šķidruma Dzesēšana)",
+    description: "Viss vienā 125kW / 261kWh ar šķidrumu dzesējams akumulatoru skapis uzņēmumiem, EPC un saules paneļu uzstādītājiem Eiropā."all-in-one" komerciālais un rūpnieciskais akumulatoru enerģijas uzkrāšanas skapis Eiropas EPC uzņēmumiem, saules enerģijas uzstādītājiem un K&R īpašniekiem.",
+    keywords: "enerģijas uzkrāšana 125kW 261kWh, rūpnieciskais BESS, šķidruma dzesēšana, KONJA POWER"
   },
   nav: {
     overview: "Pielietojums",

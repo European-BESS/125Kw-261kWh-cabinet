@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.it = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Armadio BESS C&I a Raffreddamento a Liquido",
-    description: "Armadio di accumulo di energia a batteria commerciale e industriale all-in-one a raffreddamento a liquido da 125kW / 261kWh per EPC europei, installatori fotovoltaici e proprietari C&I."
+    title: "KONJA POWER | Armadio BESS C&I 125kW/261kWh Raffreddato a Liquido (KJ-BESS-125-261L)",
+    description: "Sistema di accumulo di energia all-in-one 125kW / 261kWh raffreddato a liquido per installatori fotovoltaici, EPC e aziende in Europa. IP55, antincendio ad aerosol, AI EMS.",
+    keywords: "accumulo energia 125kW 261kWh, BESS commerciale industriale, raffreddamento a liquido, peak shaving, fotovoltaico accumulo, KONJA POWER"
   },
   nav: {
     overview: "Applicazioni",

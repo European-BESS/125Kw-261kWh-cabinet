@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.hu = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Folyadékhűtéses Kereskedelmi és Ipari BESS Szekrény",
-    description: "125 kW / 261 kWh folyadékhűtéses all-in-one kereskedelmi és ipari akkumulátoros energiatároló szekrény európai EPC-k, napelemes kivitelezők és C&I tulajdonosok számára."
+    title: "KONJA POWER | 125kW/261kWh Folyadékhűtéses Ipari Energiatároló (BESS)",
+    description: "All-in-one 125kW / 261kWh folyadékhűtéses kereskedelmi és ipari akkumulátoros energiatároló szekrény EPC-k és napelem telepítők számára Európában.",
+    keywords: "energiatároló 125kW 261kWh, ipari BESS, folyadékhűtéses akkumulátor, csúcsterhelés csökkentés, KONJA POWER"
   },
   nav: {
     overview: "Alkalmazások",

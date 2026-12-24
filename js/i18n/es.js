@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.es = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Armario BESS C&I Refrigerado por Líquido",
-    description: "Armario de almacenamiento de energía en batería comercial e industrial todo en uno refrigerado por líquido de 125kW / 261kWh para EPCs europeos, instaladores solares y propietarios C&I."
+    title: "KONJA POWER | Armario BESS C&I 125kW/261kWh Refrigerado por Líquido",
+    description: "Sistema de almacenamiento de energía todo en uno 125kW / 261kWh refrigerado por líquido para instaladores solares, EPC y empresas en Europa. IP55, extinción por aerosol, AI EMS.",
+    keywords: "batería comercial 125kW 261kWh, almacenamiento energía C&I, refrigeración líquida BESS, peak shaving, autoconsumo industrial, KONJA POWER"
   },
   nav: {
     overview: "Aplicaciones",

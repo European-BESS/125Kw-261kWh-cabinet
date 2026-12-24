@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.de = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Flüssiggekühlter C&I BESS Batteriespeicher",
-    description: "125kW / 261kWh flüssiggekühlter All-in-One-Gewerbe- und Industriespeicher (C&I BESS) für europäische EPCs, Solarinstallateure und Gewerbebetreiber."
+    title: "KONJA POWER | 125kW/261kWh Flüssiggekühlter Gewerbe-Batteriespeicher (KJ-BESS-125-261L)",
+    description: "125kW / 261kWh flüssiggekühlter All-in-One Gewerbe- und Industriespeicher für EPCs, Solarinstallateure und Unternehmen in Europa. IP55, Aerosol-Brandschutz, KI-EMS.",
+    keywords: "125kW 261kWh Batteriespeicher, Gewerbespeicher flüssiggekühlt, Industriespeicher BESS, Spitzenlastkappung, PV Speicher Gewerbe, KONJA POWER, KJ-BESS-125-261L"
   },
   nav: {
     overview: "Anwendungen",

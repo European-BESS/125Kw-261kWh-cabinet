@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.en = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Liquid-Cooled C&I BESS Cabinet",
-    description: "125kW / 261kWh liquid-cooled all-in-one commercial & industrial battery energy storage cabinet for European EPCs, solar installers, and C&I owners."
+    title: "KONJA POWER | 125kW/261kWh Liquid-Cooled C&I BESS Cabinet (KJ-BESS-125-261L)",
+    description: "125kW / 261kWh liquid-cooled all-in-one commercial & industrial battery energy storage cabinet for European EPCs, solar installers, and C&I owners. IP55, aerosol fire suppression, AI EMS.",
+    keywords: "125kW 261kWh BESS, liquid-cooled energy storage cabinet, C&I battery storage, commercial BESS Europe, peak shaving, solar plus storage, KONJA POWER, KJ-BESS-125-261L"
   },
   nav: {
     overview: "Applications",

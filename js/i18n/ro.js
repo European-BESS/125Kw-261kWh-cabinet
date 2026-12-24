@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.ro = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Dulap BESS Comercial și Industrial Răcit cu Lichid",
-    description: "Dulap all-in-one de stocare a energiei cu baterii pentru uz comercial și industrial, 125kW / 261kWh, răcit cu lichid, destinat EPC-urilor europene, instalatorilor solari și proprietarilor C&I."
+    title: "KONJA POWER | Sistem Stocare Energie C&I 125kW/261kWh Răcit cu Lichid",
+    description: "Dulap de stocare energie all-in-one 125kW / 261kWh răcit cu lichid pentru instalatori fotovoltaici, EPC și companii din Europa. IP55, stingere cu aerosoli, AI EMS.",
+    keywords: "stocare energie 125kW 261kWh, BESS comercial industrial, răcire cu lichid, reducere vârf de sarcină, KONJA POWER"
   },
   nav: {
     overview: "Aplicații",

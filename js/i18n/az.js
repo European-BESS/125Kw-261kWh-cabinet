@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.az = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Maye Soyutmalı C&I BESS Şkafı",
-    description: "Avropa EPC-ləri, günəş enerjisi quraşdırıcıları və C&I sahibləri üçün 125kW / 261kWh maye soyutmalı hamısı birində kommersiya və sənaye batareya enerji saxlama şkafı."
+    title: "KONJA POWER | 125kW/261kWh Maye Soyutmalı Sənaye Enerji Saxlama Sistemi",
+    description: "EPC-lər, günəş enerjisi quraşdırıcıları və müəssisələr üçün 125kW / 261kWh maye soyutmalı BESS kabineti.",
+    keywords: "enerji saxlama 125kW 261kWh, sənaye BESS, maye soyutma, KONJA POWER"
   },
   nav: {
     overview: "Tətbiqlər",

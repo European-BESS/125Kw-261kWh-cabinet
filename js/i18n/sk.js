@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.sk = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Kvapalinou chladený C&I BESS kabinet",
-    description: "125kW / 261kWh kvapalinou chladený all-in-one komerčný a priemyselný batériový úložisko pre európske EPC, solárnych inštalatérov a C&I vlastníkov."
+    title: "KONJA POWER | Priemyselné Batériové Úložisko 125kW/261kWh s Kvapalinovým Chladením",
+    description: "All-in-one batériové úložisko energie 125kW / 261kWh s kvapalinovým chladením pre firmy, EPC a solárnych inštalatérov v Európe.",
+    keywords: "batériové úložisko 125kW 261kWh, priemyselný BESS, kvapalinové chladenie, KONJA POWER"
   },
   nav: {
     overview: "Aplikácie",

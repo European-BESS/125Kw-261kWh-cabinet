@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.sr = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Tečnošću Hlađen K&I BESS Кabinet",
-    description: "125kW / 261kWh tečnošću hlađeni sve-u-jednom komercijalni i industrijski kabinet za skladištenje baterijske energije za evropske EPC izvođače, solarne instalatere i vlasnike K&I objekata."
+    title: "KONJA POWER | 125kW/261kWh Industrijski Sistem za Skladištenje Energije (Tečno Hlađenje)",
+    description: "All-in-one baterijski sistem 125kW / 261kWh sa tečnim hlađenjem za komercijalne i industrijske objekte, EPC i solarne instalatere.",
+    keywords: "skladištenje energije 125kW 261kWh, industrijski BESS, tečno hlađenje, KONJA POWER"
   },
   nav: {
     overview: "Primene",

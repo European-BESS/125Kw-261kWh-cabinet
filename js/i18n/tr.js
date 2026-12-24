@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.tr = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Sıvı Soğutmalı C&I Enerji Depolama Kabini",
-    description: "Avrupalı EPC'ler, güneş enerjisi montajcıları ve C&I sahipleri için 125kW / 261kWh sıvı soğutmalı hep bir arada ticari ve endüstriyel pil enerji depolama kabini."
+    title: "KONJA POWER | 125kW/261kWh Sıvı Soğutmalı Endüstriyel Enerji Depolama Sistemi (BESS)",
+    description: "Avrupa ve dünya çapında EPC'ler, güneş enerjisi kurulumcuları ve işletmeler için 125kW / 261kWh sıvı soğutmalı hepsi bir arada BESS kabini.",
+    keywords: "125kW 261kWh enerji depolama, sıvı soğutmalı BESS, endüstriyel batarya, KONJA POWER"
   },
   nav: {
     overview: "Uygulamalar",

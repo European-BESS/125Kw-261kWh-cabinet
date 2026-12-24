@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.cs = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Kapalinou chlazený C&I BESS kabinet",
-    description: "125kW / 261kWh kapalinou chlazený all-in-one komerční a průmyslový bateriový systém úložiště energie pro evropské EPC dodavatele, solární instalatéry a majitele C&I."
+    title: "KONJA POWER | Průmyslové Bateriové Úložiště 125kW/261kWh s Kapalinovým Chlazením",
+    description: "All-in-one bateriové úložiště energie 125kW / 261kWh s kapalinovým chlazením pro firmy, EPC a solární instalatéry v Evropě. IP55, AI EMS.",
+    keywords: "bateriové úložiště 125kW 261kWh, průmyslový BESS, kapalinové chlazení, peak shaving, fotovoltaika firmy, KONJA POWER"
   },
   nav: {
     overview: "Aplikace",

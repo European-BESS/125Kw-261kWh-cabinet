@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.no = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Væskekjølt N&I BESS-skap",
-    description: "125 kW / 261 kWh væskekjølt alt-i-ett batterienergilagringsskap for næring og industri, utviklet for europeiske EPC-er, solcelleinstallatører og bedriftskunder."
+    title: "KONJA POWER | 125kW/261kWh Væskekjølt Nærings- og Industribatteri (BESS)",
+    description: "Alt-i-ett 125kW / 261kWh væskekjølt batterilagringssystem for kommersielle og industrielle bygg, EPC og solcelleinstallatører.",
+    keywords: "batterilagring 125kW 261kWh, næringsbatteri BESS, væskekjølt, effekttopp, KONJA POWER"
   },
   nav: {
     overview: "Applikasjoner",

@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.fi = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Nestemäisesti Jäähdytetty C&I-akkuenergiavarastokontti",
-    description: "125 kW / 261 kWh nestemäisesti jäähdytetty all-in-one-kaupallinen ja teollinen akkuenergiavarasto eurooppalaisille EPC-urakoitsijoille, aurinkovoima-asentajille ja C&I-kiinteistöjen omistajille."
+    title: "KONJA POWER | 125kW/261kWh Nestejäähdytteinen Teollinen Energiavarasto (BESS)",
+    description: "Kaikki-yhdessä 125kW / 261kWh nestejäähdytteinen akkuvarasto yrityksille, EPC-toimijoille ja aurinkovoimaloiden asentajille Euroopassa.",
+    keywords: "energiavarasto 125kW 261kWh, teollinen BESS, nestejäähdytteinen, huipputehon leikkaus, KONJA POWER"
   },
   nav: {
     overview: "Sovellukset",

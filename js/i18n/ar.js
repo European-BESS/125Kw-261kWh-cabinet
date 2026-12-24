@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.ar = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Liquid-Cooled C&I BESS Cabinet",
-    description: "خزان تخزين طاقة بطارية تجاري وصناعي مبرد بالسوائل الكل في واحد بقدرة 125kW / 261kWh لشركات المقاولات والهندسة الأوروبية (EPCs)، ومثبتي الطاقة الشمسية، وأصحاب القطاع التجاري والصناعي."
+    title: "KONJA POWER | نظام تخزين الطاقة التجاري والصناعي 125kW/261kWh بتبريد سائل",
+    description: "خزانة تخزين طاقة بالبطاريات متكاملة 125kW / 261kWh بتبريد سائل لشركات EPC ومركبي الطاقة الشمسية والمنشآت التجارية والصناعية.",
+    keywords: "تخزين الطاقة 125kW 261kWh, نظام BESS تجاري وصناعي, تبريد سائل, KONJA POWER"
   },
   nav: {
     overview: "التطبيقات",

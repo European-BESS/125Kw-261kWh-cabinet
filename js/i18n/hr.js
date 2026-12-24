@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.hr = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Ormar s tekućinski hlađenim C&I BESS sustavom",
-    description: "125kW / 261kWh tekućinski hlađeni sve-u-jednom komercijalni i industrijski ormar za pohranu energije baterijom za europske EPC izvođače, solarne instalatere i vlasnike C&I postrojenja."
+    title: "KONJA POWER | 125kW/261kWh Industrijski Sustav Pohrane Energije s Tekućim Hlađenjem",
+    description: "All-in-one baterijski ormar 125kW / 261kWh s tekućim hlađenjem za komercijalne i industrijske projekte, EPC i solarne instalatere.",
+    keywords: "pohrana energije 125kW 261kWh, industrijski BESS, tekuće hlađenje, KONJA POWER"
   },
   nav: {
     overview: "Primjene",

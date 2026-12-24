@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.et = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Vedelikjahutusega äri- ja tööstusliku akusalvestuse (C&I BESS) kapp",
-    description: "125 kW / 261 kWh vedelikjahutusega kõik-ühes kaubanduslik ja tööstuslik akusalvestuskapp Euroopa peatöövõtjatele, päikesepargi paigaldajatele ning äri- ja tööstusobjektide omanikele."
+    title: "KONJA POWER | 125kW/261kWh Vedelikjahutusega Tööstuslik Energiasalvesti",
+    description: "Kõik-ühes 125kW / 261kWh vedelikjahutusega akusalvesti ettevõtetele, EPC-dele ja päikesepaneelide paigaldajatele Euroopas.",
+    keywords: "energiasalvesti 125kW 261kWh, tööstuslik BESS, vedelikjahutus, KONJA POWER"
   },
   nav: {
     overview: "Rakendused",

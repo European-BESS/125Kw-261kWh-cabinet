@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.sq = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Kabinet BESS C&I me Ftohje me Lëng",
-    description: "Kabinet ruajtjeje energjie baterie komerciale dhe industriale të ftohur me lëng 125kW / 261kWh, i gjithë-në-një, për EPC-të evropiane, instaluesit e sistemeve solare dhe pronarët e C&I."
+    title: "KONJA POWER | Sistem Magazinimi Energjie C&I 125kW/261kWh me Ftohje me Lëng",
+    description: "Sistem all-in-one i magazinimit të energjisë 125kW / 261kWh me ftohje me lëng për instaluesit solarë, EPC dhe bizneset në Evropë.",
+    keywords: "magazinim energjie 125kW 261kWh, BESS industrial, ftohje me lëng, KONJA POWER"
   },
   nav: {
     overview: "Aplikimet",

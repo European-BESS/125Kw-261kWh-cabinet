@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.ga = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Comh-Aireacht Stórála Fuinnimh Leachtfhuaraithe C&I",
-    description: "Comh-Aireacht stórála fuinnimh ceallraí tráchtála agus tionsclaíoch uile-i-neamhbhríoch leachtfhuaraithe 125kW / 261kWh do EPCanna Eorpacha, suiteálaithe gréine, agus úinéirí C&I."
+    title: "KONJA POWER | Córas Stórála Fuinnimh C&I 125kW/261kWh Fuaraithe le Leacht",
+    description: "Córas stórála fuinnimh ceallraí uile-i-gceann 125kW / 261kWh fuaraithe le leacht do suiteálaithe gréine, EPCanna agus gnólachtaí san Eoraip.",
+    keywords: "stóráil fuinnimh 125kW 261kWh, BESS tráchtála, fuarú leachtach, KONJA POWER"
   },
   nav: {
     overview: "Feidhmchláir",

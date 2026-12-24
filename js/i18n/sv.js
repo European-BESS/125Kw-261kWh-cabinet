@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.sv = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Vätskekyld C&I BESS-battericontainer",
-    description: "125kW / 261kWh vätskekyld alt-i-ett kommersiell och industriell batterilagringsskåp för europeiska EPC-företag, solcellsinstallatörer och C&I-ägare."
+    title: "KONJA POWER | 125kW/261kWh Vätskekyld Kommersiell Energilagring (BESS)",
+    description: "Allt-i-ett 125kW / 261kWh vätskekyld batterilagring för kommersiella och industriella fastigheter, solcellsinstallatörer och EPC i Europa.",
+    keywords: "energilagring 125kW 261kWh, batterilager företag, vätskekyld BESS, effekttoppskapning, solceller batteri, KONJA POWER"
   },
   nav: {
     overview: "Applikationer",

@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.nl = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Vloeistofgekoelde C&I BESS-kast",
-    description: "125kW / 261kWh vloeistofgekoelde alles-in-één commerciële en industriële batterij-energieopslagkast voor Europese EPC's, zonne-installateurs en C&I-eigenaren."
+    title: "KONJA POWER | 125kW/261kWh Vloeistofgekoelde Zakelijke Batterijopslag (BESS)",
+    description: "All-in-one 125kW / 261kWh vloeistofgekoelde zakelijke en industriële batterijopslag voor zonne-installateurs, EPC's en bedrijven in Europa. IP55, AI EMS.",
+    keywords: "batterijopslag 125kW 261kWh, zakelijke energieopslag, vloeistofgekoeld BESS, peak shaving, zonne-energie opslag, KONJA POWER"
   },
   nav: {
     overview: "Toepassingen",

@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.sl = {
   meta: {
-    title: "KONJA POWER | KJ-BESS-125-261L Tehl S Tekočinskim Hlajenjem C&I BESS Omara",
-    description: "125kW / 261kWh tekočinskim hlajenjem opremljena komercialna in industrijska baterijska hramba energije za evropske EPC podjetje, solarne monterje in C&I lastnike."
+    title: "KONJA POWER | 125kW/261kWh Industrijski Hranilnik Energije s Tekočinskim Hlajenjem",
+    description: "All-in-one 125kW / 261kWh tekočinsko hlajen baterijski hranilnik energije za podjetja, EPC in monterje sončnih elektrarn v Evropi.",
+    keywords: "hranilnik energije 125kW 261kWh, industrijski BESS, tekočinsko hlajenje, KONJA POWER"
   },
   nav: {
     overview: "Uporaba",

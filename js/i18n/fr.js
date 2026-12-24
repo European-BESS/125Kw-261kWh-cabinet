@@ -1,8 +1,9 @@
 window.I18N_DATA = window.I18N_DATA || {};
 window.I18N_DATA.fr = {
   meta: {
-    title: "KONJA POWER | Armoire C&I BESS à refroidissement liquide KJ-BESS-125-261L",
-    description: "Armoire de stockage d'énergie par batterie tout-en-un commerciale et industrielle à refroidissement liquide de 125 kW / 261 kWh pour les EPC européens, les installateurs solaires et les propriétaires C&I."
+    title: "KONJA POWER | Armoire de Stockage d'Énergie C&I 125kW/261kWh à Refroidissement Liquide",
+    description: "Système de stockage d'énergie par batterie tout-en-un 125kW / 261kWh à refroidissement liquide pour installateurs solaires, EPC et sites industriels en Europe.",
+    keywords: "stockage batterie 125kW 261kWh, BESS commercial et industriel, refroidissement liquide, écrêtage des pointes, autoconsommation solaire, KONJA POWER"
   },
   nav: {
     overview: "Applications",
