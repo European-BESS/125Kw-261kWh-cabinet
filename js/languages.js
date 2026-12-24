@@ -2,7 +2,7 @@
  * KONJA POWER - 37 Supported Languages Configuration
  * Base URL strictly omits index.html as required for GitHub Pages / Cloudflare Pages / Vercel directory routing.
  */
-window.KONJA_BASE_URL = "https://european-bess.github.io/125Kw-261kWh-cabinet";
+window.KONJA_BASE_URL = "https://konjabess.com/125Kw-261kWh-cabinet";
 
 window.KONJA_LANGUAGES = [
   { code: "en", name: "English", native: "English", flag: "🇬🇧" },

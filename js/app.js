@@ -173,7 +173,7 @@
   const langMenu = document.getElementById("lang-dropdown-menu");
   const langLabel = document.getElementById("current-lang-label");
   const languages = window.KONJA_LANGUAGES || [];
-  const baseUrl = window.KONJA_BASE_URL || "https://european-bess.github.io/125Kw-261kWh-cabinet";
+  const baseUrl = window.KONJA_BASE_URL || "https://konjabess.com/125Kw-261kWh-cabinet";
 
   const currentLangObj = languages.find((l) => l.code === CURRENT_LANG) || languages[0];
   if (langLabel && currentLangObj) {

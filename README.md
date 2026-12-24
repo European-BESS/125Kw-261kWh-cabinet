@@ -24,7 +24,7 @@ konja-kj-bess-125-261l/
 ```
 
 ## Multi-Language Deployment (37 Languages)
-- All 37 language links in the header dropdown point directly to directory URLs without `index.html` (e.g., `https://european-bess.github.io/125Kw-261kWh-cabinet/de`).
+- All 37 language links in the header dropdown point directly to directory URLs without `index.html` (e.g., `https://konjabess.com/125Kw-261kWh-cabinet/de`).
 - To add another language (e.g., German):
   1. Copy `js/i18n/en.js` to `js/i18n/de.js` and translate values under `window.I18N_DATA.de`.
   2. Create a `de/index.html` (pointing `<html lang="de" data-lang="de">` and loading `../js/i18n/de.js`).
