@@ -1,6 +1,9 @@
 /* KONJA POWER - 125kW/261kWh Liquid-Cooled C&I BESS Cabinet
- * Redesigned Visual Layer (Reference: konja-website-redesigned)
- * Theme: #8fd3f4 & #84fab0 Ambient Gradients + Glassmorphism + Scroll-Driven Motion
+ * Redesigned Visual Layer v2
+ * Fixes:
+ *   1. Distinct alternating section gradient backgrounds (#8fd3f4 & #84fab0)
+ *   2. Fixed double/nested border on the inquiry form (styled outer card only)
+ *   3. Tighter vertical spacing between sections for a more compact rhythm
  */
 
 :root {
@@ -9,11 +12,11 @@
   --konja-green: #00B86B;
   --kj-sky: #8fd3f4;
   --kj-mint: #84fab0;
-  --kj-glass-bg: rgba(255, 255, 255, 0.62);
-  --kj-glass-bg-strong: rgba(255, 255, 255, 0.78);
-  --kj-glass-border: rgba(143, 211, 244, 0.42);
-  --kj-glass-shadow: 0 12px 36px rgba(15, 23, 42, 0.06), 0 2px 8px rgba(0, 87, 231, 0.04);
-  --kj-glass-shadow-hover: 0 20px 44px rgba(15, 23, 42, 0.10), 0 6px 18px rgba(132, 250, 176, 0.22);
+  --kj-glass-bg: rgba(255, 255, 255, 0.72);
+  --kj-glass-bg-strong: rgba(255, 255, 255, 0.88);
+  --kj-glass-border: rgba(143, 211, 244, 0.45);
+  --kj-glass-shadow: 0 12px 32px rgba(15, 23, 42, 0.06), 0 2px 8px rgba(0, 87, 231, 0.04);
+  --kj-glass-shadow-hover: 0 18px 40px rgba(15, 23, 42, 0.10), 0 6px 18px rgba(132, 250, 176, 0.24);
   --kj-scroll: 0;
   --kj-progress: 0;
 }
@@ -23,7 +26,7 @@ html {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans Arabic', sans-serif;
 }
 
-/* 1. Multi-point low-opacity radial gradient atmosphere (#8fd3f4 & #84fab0) */
+/* Base ambient atmosphere */
 body {
   position: relative;
   color: #0F172A;
@@ -31,15 +34,15 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
   background-image:
-    radial-gradient(at 8% 12%, rgba(143, 211, 244, 0.34) 0px, transparent 48%),
-    radial-gradient(at 92% 10%, rgba(132, 250, 176, 0.32) 0px, transparent 46%),
-    radial-gradient(at 50% 48%, rgba(143, 211, 244, 0.18) 0px, transparent 54%),
-    radial-gradient(at 14% 84%, rgba(132, 250, 176, 0.28) 0px, transparent 48%),
-    radial-gradient(at 88% 82%, rgba(143, 211, 244, 0.26) 0px, transparent 46%);
+    radial-gradient(at 8% 12%, rgba(143, 211, 244, 0.28) 0px, transparent 48%),
+    radial-gradient(at 92% 10%, rgba(132, 250, 176, 0.26) 0px, transparent 46%),
+    radial-gradient(at 50% 48%, rgba(143, 211, 244, 0.14) 0px, transparent 54%),
+    radial-gradient(at 14% 84%, rgba(132, 250, 176, 0.22) 0px, transparent 48%),
+    radial-gradient(at 88% 82%, rgba(143, 211, 244, 0.20) 0px, transparent 46%);
   background-attachment: fixed;
 }
 
-/* 2. Scroll-driven animated ambient aura layer */
+/* Scroll-driven animated ambient aura layer */
 body::after {
   content: "";
   position: fixed;
@@ -47,8 +50,8 @@ body::after {
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(circle at 22% 28%, rgba(143, 211, 244, 0.26) 0%, transparent 40%),
-    radial-gradient(circle at 78% 70%, rgba(132, 250, 176, 0.24) 0%, transparent 42%);
+    radial-gradient(circle at 22% 28%, rgba(143, 211, 244, 0.22) 0%, transparent 40%),
+    radial-gradient(circle at 78% 70%, rgba(132, 250, 176, 0.20) 0%, transparent 42%);
   transform: translate3d(
       calc((var(--kj-scroll) - 0.5) * 4.5%),
       calc((var(--kj-scroll) - 0.5) * -7%),
@@ -59,14 +62,14 @@ body::after {
   will-change: transform;
 }
 
-/* 3. Subtle micro-noise texture overlay for tactile frosted depth */
+/* Subtle micro-noise texture overlay */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  opacity: 0.04;
+  opacity: 0.035;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
@@ -75,7 +78,7 @@ header, main, footer, section {
   z-index: 1;
 }
 
-/* 4. Top scroll progress indicator */
+/* Top scroll progress indicator */
 #kj-scroll-progress {
   position: fixed;
   top: 0;
@@ -93,36 +96,97 @@ html[dir="rtl"] #kj-scroll-progress {
   transform-origin: right center;
 }
 
-/* 5. Make solid white/light sections slightly translucent so the aurora shines through */
-main > section.bg-white,
-section#case-study,
-section#overview,
-section#architecture,
-section#specs,
-section#inquiry {
-  background-color: rgba(255, 255, 255, 0.36) !important;
+/* =====================================================================
+ * FIX 1 & 3: Distinct Alternating Section Gradients + Compact Spacing
+ * ===================================================================== */
+main > section.engineering-grid {
+  padding-top: 2.75rem !important;
+  padding-bottom: 3rem !important;
+  background:
+    linear-gradient(125deg, rgba(143, 211, 244, 0.34) 0%, rgba(255, 255, 255, 0.65) 52%, rgba(132, 250, 176, 0.28) 100%),
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px) !important;
+  background-size: 100% 100%, 36px 36px, 36px 36px !important;
+  border-bottom: 1px solid rgba(143, 211, 244, 0.42) !important;
 }
 
-/* 6. Header glassmorphism */
+section#case-study {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+  background: linear-gradient(135deg, rgba(132, 250, 176, 0.26) 0%, rgba(255, 255, 255, 0.72) 55%, rgba(143, 211, 244, 0.18) 100%) !important;
+  border-top: 1px solid rgba(132, 250, 176, 0.40) !important;
+  border-bottom: 1px solid rgba(132, 250, 176, 0.40) !important;
+}
+
+section#overview {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.86) 0%, rgba(240, 249, 255, 0.78) 100%) !important;
+  border-bottom: 1px solid rgba(143, 211, 244, 0.30) !important;
+}
+
+section#architecture {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+  background: linear-gradient(125deg, rgba(143, 211, 244, 0.32) 0%, rgba(236, 253, 245, 0.76) 55%, rgba(132, 250, 176, 0.28) 100%) !important;
+  border-top: 1px solid rgba(143, 211, 244, 0.40) !important;
+  border-bottom: 1px solid rgba(132, 250, 176, 0.40) !important;
+}
+
+section#specs {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88) 0%, rgba(244, 251, 253, 0.82) 100%) !important;
+  border-bottom: 1px solid rgba(143, 211, 244, 0.30) !important;
+}
+
+section#inquiry {
+  padding-top: 3rem !important;
+  padding-bottom: 3.25rem !important;
+  background: linear-gradient(135deg, rgba(132, 250, 176, 0.24) 0%, rgba(240, 249, 255, 0.78) 52%, rgba(143, 211, 244, 0.30) 100%) !important;
+}
+
+@media (min-width: 640px) {
+  main > section.engineering-grid {
+    padding-top: 3.25rem !important;
+    padding-bottom: 3.5rem !important;
+  }
+  section#case-study,
+  section#overview,
+  section#architecture,
+  section#specs,
+  section#inquiry {
+    padding-top: 3.75rem !important;
+    padding-bottom: 3.75rem !important;
+  }
+}
+
+/* Slightly tighten heading bottom margins inside sections */
+section#overview .mb-12,
+section#architecture .mb-12,
+section#specs .mb-10 {
+  margin-bottom: 2rem !important;
+}
+
+/* Header glassmorphism */
 header {
-  background: rgba(255, 255, 255, 0.68) !important;
+  background: rgba(255, 255, 255, 0.76) !important;
   backdrop-filter: blur(18px) saturate(160%);
   -webkit-backdrop-filter: blur(18px) saturate(160%);
-  border-bottom: 1px solid rgba(143, 211, 244, 0.32) !important;
+  border-bottom: 1px solid rgba(143, 211, 244, 0.36) !important;
   transition: background-color 0.28s ease, box-shadow 0.28s ease;
 }
 
 header.kj-header-scrolled {
-  background: rgba(255, 255, 255, 0.84) !important;
+  background: rgba(255, 255, 255, 0.90) !important;
   box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
 }
 
-/* 7. Frosted-glass cards, stats, forms, dropdowns */
+/* Frosted-glass cards, stats, dropdowns (NOT the inner <form> element!) */
 #hero-stats > div,
-#case-highlights > div,
 #overview-grid > div,
 #architecture-grid > div,
-#b2b-inquiry-form,
+#case-highlights > li,
 .lang-dropdown-menu,
 #lang-dropdown-menu {
   background: var(--kj-glass-bg) !important;
@@ -135,6 +199,50 @@ header.kj-header-scrolled {
               box-shadow 0.28s ease,
               border-color 0.28s ease,
               background-color 0.28s ease;
+}
+
+#case-highlights > li {
+  padding: 0.75rem 1rem;
+}
+
+/* =====================================================================
+ * FIX 2: Clean Single Frosted-Glass Card on the Form Wrapper Only
+ * ===================================================================== */
+#inquiry .lg\:col-span-7 > div {
+  background: rgba(255, 255, 255, 0.80) !important;
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid rgba(143, 211, 244, 0.55) !important;
+  border-radius: 1.25rem !important;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.07), 0 4px 12px rgba(0, 87, 231, 0.05) !important;
+}
+
+#b2b-inquiry-form {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Form input glass focus feedback */
+#b2b-inquiry-form input,
+#b2b-inquiry-form select,
+#b2b-inquiry-form textarea {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  border: 1px solid rgba(148, 163, 184, 0.45) !important;
+  border-radius: 0.75rem !important;
+  transition: border-color 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+#b2b-inquiry-form input:focus,
+#b2b-inquiry-form select:focus,
+#b2b-inquiry-form textarea:focus {
+  outline: none;
+  background-color: #FFFFFF !important;
+  border-color: var(--konja-blue) !important;
+  box-shadow: 0 0 0 3px rgba(143, 211, 244, 0.35);
 }
 
 /* Cabinet image showcase container glass glow */
@@ -169,7 +277,7 @@ header.kj-header-scrolled {
   background-color: rgba(143, 211, 244, 0.14);
 }
 
-/* 8. Pointer-following radial spotlight effect on cards */
+/* Pointer-following radial spotlight effect on cards */
 .kj-spotlight {
   position: relative;
   overflow: hidden;
@@ -207,24 +315,7 @@ header.kj-header-scrolled {
   opacity: 1;
 }
 
-/* 9. Form input glass focus feedback */
-#b2b-inquiry-form input,
-#b2b-inquiry-form select,
-#b2b-inquiry-form textarea {
-  background-color: rgba(255, 255, 255, 0.78) !important;
-  border: 1px solid rgba(148, 163, 184, 0.42) !important;
-  transition: border-color 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
-}
-
-#b2b-inquiry-form input:focus,
-#b2b-inquiry-form select:focus,
-#b2b-inquiry-form textarea:focus {
-  outline: none;
-  background-color: #FFFFFF !important;
-  border-color: var(--kj-sky) !important;
-  box-shadow: 0 0 0 4px rgba(143, 211, 244, 0.28);
-}
-
+/* Submit button gradient sheen */
 #form-submit-btn {
   background-image: linear-gradient(110deg, var(--konja-blue) 0%, #0ea5e9 52%, var(--konja-green) 100%);
   background-size: 160% 100%;
@@ -238,7 +329,7 @@ header.kj-header-scrolled {
   box-shadow: 0 14px 28px rgba(0, 184, 107, 0.24);
 }
 
-/* 10. Scroll reveal animations */
+/* Scroll reveal animations */
 .kj-reveal {
   opacity: 0;
   transform: translateY(20px);
@@ -251,7 +342,7 @@ header.kj-header-scrolled {
   transform: translateY(0);
 }
 
-/* 11. Brand gradient text & RTL support */
+/* Brand gradient text & RTL support */
 .brand-gradient-text {
   background: linear-gradient(95deg, #0057E7 0%, #0ea5e9 45%, #00B86B 100%);
   -webkit-background-clip: text;
