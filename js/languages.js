@@ -1,5 +1,5 @@
 /**
- * KONJA POWER - 37 Supported Languages Configuration
+ * KONJA POWER - 45 Supported Languages Configuration
  * Base URL strictly omits index.html as required for GitHub Pages / Cloudflare Pages / Vercel directory routing.
  */
 window.KONJA_BASE_URL = "https://konjabess.com/125Kw-261kWh-cabinet";
@@ -41,5 +41,13 @@ window.KONJA_LANGUAGES = [
   { code: "fa", name: "Persian", native: "فارسی", flag: "🇮🇷" },
   { code: "ru", name: "Russian", native: "Русский", flag: "🇷🇺" },
   { code: "ga", name: "Irish", native: "Gaeilge", flag: "🇮🇪" },
-  { code: "fi", name: "Finnish", native: "Suomi", flag: "🇫🇮" }
+  { code: "fi", name: "Finnish", native: "Suomi", flag: "🇫🇮" },
+  { code: "lb", name: "Luxembourgish", native: "Lëtzebuergesch", flag: "🇱🇺" },
+  { code: "mt", name: "Maltese", native: "Malti", flag: "🇲🇹" },
+  { code: "is", name: "Icelandic", native: "Íslenska", flag: "🇮🇸" },
+  { code: "vi", name: "Vietnamese", native: "Tiếng Việt", flag: "🇻🇳" },
+  { code: "id", name: "Indonesian", native: "Bahasa Indonesia", flag: "🇮🇩" },
+  { code: "th", name: "Thai", native: "ไทย", flag: "🇹🇭" },
+  { code: "ms", name: "Malay", native: "Bahasa Melayu", flag: "🇲🇾" },
+  { code: "hi", name: "Hindi", native: "हिन्दी", flag: "🇮🇳" }
 ];
